@@ -49,24 +49,24 @@
   },
   "devDependencies": {
     "@iconify-json/catppuccin": "^1.2.17",
-    "@iconify-json/vscode-icons": "^1.2.99",
-    "@pengzhanbo/oxc-config": "^2.15.1",
-    "@pengzhanbo/tsconfig": "^2.15.1",
+    "@iconify-json/vscode-icons": "^1.2.105",
+    "@pengzhanbo/oxc-config": "^2.15.2",
+    "@pengzhanbo/tsconfig": "^2.15.2",
     "@pengzhanbo/utils": "^3.12.0",
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
     "ansis": "^4.5.0",
     "bumpp": "^12.3.0",
     "nano-staged": "^1.0.2",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2007",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "publint": "^0.3.25",
     "simple-git-hooks": "^2.14.0",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.10",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "simple-git-hooks": {
     "pre-commit": "./node_modules/.bin/nano-staged --allow-empty"
@@ -80,7 +80,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "^12.21.0",
+      "version": "^12.23.0",
       "onFail": "download"
     }
   },
